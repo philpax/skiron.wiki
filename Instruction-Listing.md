@@ -4,6 +4,7 @@ Pseudo | `push` |  | Push the given register onto the stack (i.e. `add sp, -4; s
 Pseudo | `pop` |  | Pop the given register from the stack (i.e. `load register, sp; add sp, 4`).
 Pseudo | `loadi` |  | Load the given 32-bit immediate, or label, into a register.
 Pseudo | `db` |  | Create `arg1` bytes, each containing `arg2`.
+Pseudo | `rep` |  | Repeat the following instruction `arg1` times.
 `0x00` | `load` | `dst, src` | Loads the value located in `[src]` into `dst`.
 `0x01` | `store` | `dst, src` | Stores the value located in `src` into `[dst]`.
 `0x02` | `loadli` | `dst, imm` | Load the immediate into the lower half of `src`.
