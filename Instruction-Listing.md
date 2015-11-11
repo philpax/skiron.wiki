@@ -5,6 +5,7 @@ Pseudo | `pop` |  | Pop the given register from the stack (i.e. `load register, 
 Pseudo | `loadi` |  | Load the given 32-bit immediate, or label, into a register.
 Pseudo | `db` |  | Create a byte containing `arg2`; needs to be used with `rep` where `n > 4 && n % 4 == 0`.
 Pseudo | `rep` |  | Repeat the following instruction `arg1` times.
+Pseudo | `jr` |  | Jump to the given register.
 `0x00` | `load` | `dst, src` | Loads the value located in `[src]` into `dst`.
 `0x01` | `store` | `dst, src` | Stores the value located in `src` into `[dst]`.
 `0x02` | `loadli` | `dst, imm` | Load the immediate into the lower half of `src`.
