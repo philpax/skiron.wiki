@@ -3,7 +3,7 @@ Opcode | Instruction | Operands | Description
 Pseudo | `push` |  | Push the given register onto the stack (i.e. `add sp, -4; store sp, register`).
 Pseudo | `pop` |  | Pop the given register from the stack (i.e. `load register, sp; add sp, 4`).
 Pseudo | `loadi` |  | Load the given 32-bit immediate, or label, into a register.
-Pseudo | `db` |  | Create `arg1` bytes, each containing `arg2`.
+Pseudo | `db` |  | Create a byte containing `arg2`; needs to be used with `rep` where `n > 4 && n % 4 == 0`.
 Pseudo | `rep` |  | Repeat the following instruction `arg1` times.
 `0x00` | `load` | `dst, src` | Loads the value located in `[src]` into `dst`.
 `0x01` | `store` | `dst, src` | Stores the value located in `src` into `[dst]`.
