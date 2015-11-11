@@ -28,5 +28,6 @@ Pseudo | `rep` |  | Repeat the following instruction `arg1` times.
 `0x23` | `jne` | `label` | If the zero flag is not set, jump to the given label.
 `0x24` | `jgt` | `label` | If the greater flag is set, jump to the given label.
 `0x25` | `jlt` | `label` | If the less flag is set, jump to the given label.
-`0x26 - 0x3E` | | | Unallocated opcodes (25 free)
+`0x26` | `call` | `label` | Store the current instruction pointer in `ra`, and then jump to the given label.
+`0x27 - 0x3E` | | | Unallocated opcodes (24 free)
 `0x3F` | `halt` |  | Halt operation.
