@@ -20,10 +20,13 @@ Pseudo | `rep` |  | Repeat the following instruction `arg1` times.
 `0x0C` | `or` | `dst, src, src` | Bitwise-OR `src1` with `src2`, and store the result in `dst`.
 `0x0D` | `xor` | `dst, src, src` | Bitwise-XOR `src1` with `src2`, and store the result in `dst`.
 `0x0E` | `shl` | `dst, src, src` | Shift `src1` by `src2` bits to the left, and store the result in `dst`.
-`0x10` | `shr` | `dst, src, src` | Shift `src1` by `src2` bits to the right, and store the result in `dst`.
+`0x0F` | `shr` | `dst, src, src` | Shift `src1` by `src2` bits to the right, and store the result in `dst`.
+`0x10 - 0x1F` | | | Unallocated opcodes (16 free)
 `0x20` | `cmp` | `dst, src` | Compare `dst` to `src`, and update the flags register appropriately.
-`0x21` | `je` | `label` | If the zero flag is set, jump to the given label.
-`0x22` | `jne` | `label` | If the zero flag is not set, jump to the given label.
-`0x23` | `jgt` | `label` | If the greater flag is set, jump to the given label.
-`0x24` | `jlt` | `label` | If the less flag is set, jump to the given label.
+`0x21` | `j` | `label` | Jump to the given label unconditionally.
+`0x22` | `je` | `label` | If the zero flag is set, jump to the given label.
+`0x23` | `jne` | `label` | If the zero flag is not set, jump to the given label.
+`0x24` | `jgt` | `label` | If the greater flag is set, jump to the given label.
+`0x25` | `jlt` | `label` | If the less flag is set, jump to the given label.
+`0x26 - 0x3E` | | | Unallocated opcodes (25 free)
 `0x3F` | `halt` |  | Halt operation.
