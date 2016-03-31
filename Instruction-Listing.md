@@ -3,7 +3,7 @@ Opcode | Instruction | Operands | Description
 Pseudo | `move` |  | Copy the value in `src` to `dst`.
 Pseudo | `jr` |  | Jump to the given register.
 Pseudo | `rep` |  | Repeat the following instruction `arg1` times.
-Pseudo | `db` |  | Create a byte containing `arg2`; needs to be used with `rep` where `n > 4 && n % 4 == 0`.
+Pseudo | `dw` |  | Create a word containing `arg2`.
 Pseudo | `loadi` |  | Load the given 32-bit immediate, or label, into a register.
 Pseudo | `callsv` |  | Push the current return address, call the given label, and pop the return address.
 Pseudo | `pop` |  | Pop the given register from the stack (i.e. `load register, sp; add sp, 4`).
