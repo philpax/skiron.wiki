@@ -1,5 +1,5 @@
 # Registers
-As Skiron is a RISC-inspired architecture, a high register count is one of its design goals. To wit, it has 64 general registers, with 1 extended (not directly accessible) register(s). However, the upper Z registers are reserved for use with specific instructions and/or CPU operation; while they can be accessed, they are not guaranteed to operate the same way as regular registers.
+As Skiron is a RISC-inspired architecture, a high register count is one of its design goals. To wit, it has 64 general registers, with 1 extended (not directly accessible) register(s). However, the upper 5 registers are reserved for use with specific instructions and/or CPU operation; while they can be accessed, they are not guaranteed to operate the same way as regular registers.
 
 ## Standard Registers
 The standard registers have specific behaviours associated with them. These behaviours can be found in the description for each register. 
