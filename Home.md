@@ -4,3 +4,4 @@ Skiron is a basic 32-bit RISC-inspired CPU architecture. Its design goals are to
 ## Instruction Set
 * [[Instruction Listing|instruction-listing]]
 * [[Opcode Encoding|opcode-encoding]]
+* [[Registers|registers]]
