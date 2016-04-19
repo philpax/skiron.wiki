@@ -19,30 +19,15 @@ Used for three-register instructions.
 Used for one-register, one-immediate instructions.
 
 ### Field Layout
-6 bits | 2 bits | 2 bits | 6 bits | 14 bits | 2 bits
---- | --- | --- | --- | --- | ---
-`opcode` | `encoding` | `variant` | `register1` | `immediateB` | `operandSize`
-
-* `opcode` (`ubyte`, 6 bits): The opcode number.
-* `encoding` (`Encoding`, 2 bits): The encoding in use.
-* `variant` (`Variant`, 2 bits): The variant/modifier to apply to immediateB.
-* `register1` (`Register`, 6 bits): The destination/source register.
-* `immediateB` (`int`, 14 bits): The encoded signed immediate value.
-* `operandSize` (`OperandSize`, 2 bits): The sizes of the operands being used.
-
-## Encoding B16
-Used for one-register, one-16-bit-immediate instructions. This is not a real encoding: it is the result of using Encoding B with an instruction that doesn't use operandSize.
-
-### Field Layout
 6 bits | 2 bits | 2 bits | 6 bits | 16 bits
 --- | --- | --- | --- | ---
-`opcode` | `encoding` | `variant` | `register1` | `immediateB16`
+`opcode` | `encoding` | `variant` | `register1` | `immediateB`
 
 * `opcode` (`ubyte`, 6 bits): The opcode number.
 * `encoding` (`Encoding`, 2 bits): The encoding in use.
 * `variant` (`Variant`, 2 bits): The variant/modifier to apply to immediateB.
 * `register1` (`Register`, 6 bits): The destination/source register.
-* `immediateB16` (`uint`, 16 bits): The unsigned 16-bit encoded immediate value.
+* `immediateB` (`ushort`, 16 bits): The encoded unsigned immediate value.
 
 ## Encoding C
 Used for one-immediate instructions.
@@ -74,3 +59,40 @@ Used for two-register, one-immediate instructions.
 * `immediateD` (`int`, 8 bits): The encoded signed immediate value.
 * `operandSize` (`OperandSize`, 2 bits): The sizes of the operands being used.
 
+## Variants
+The last argument of an instruction can be modified by a Variant before being used in a computation.
+
+* **Identity**
+    * *Index*: 0
+    * *Description*: Pass the operand through unchanged.
+* **ShiftLeft1**
+    * *Index*: 1
+    * *Description*: Shift the operand 1 bit to the left.
+* **ShiftLeft2**
+    * *Index*: 2
+    * *Description*: Shift the operand 2 bits to the left.
+
+## Operand Formats
+An opcode has an operand format, which specifies which arguments it takes.
+
+* **DstSrc**
+    * *Index*: 0
+    * *Description*: Destination, source.
+* **DstSrcSrc**
+    * *Index*: 1
+    * *Description*: Destination, source1, source2.
+* **DstUImm**
+    * *Index*: 2
+    * *Description*: Destination, unsigned immediate.
+* **DstSrcImm**
+    * *Index*: 3
+    * *Description*: Destination, source, immediate.
+* **Label**
+    * *Index*: 4
+    * *Description*: Label.
+* **None**
+    * *Index*: 5
+    * *Description*: No operands.
+* **Pseudo**
+    * *Index*: 6
+    * *Description*: Pseudo-instruction.
