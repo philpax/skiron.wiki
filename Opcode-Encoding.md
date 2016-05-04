@@ -76,23 +76,30 @@ The last argument of an instruction can be modified by a Variant before being us
 An opcode has an operand format, which specifies which arguments it takes.
 
 * **DstSrc**
-    * *Index*: 0
-    * *Description*: Destination, source.
+    * *Description*: Destination (register), source (register)
+    * *Encoding*: A
+    * *Operand size support*: true
 * **DstSrcSrc**
-    * *Index*: 1
-    * *Description*: Destination, source1, source2.
+    * *Description*: Destination (register), source (register), source (register)
+    * *Encoding*: A
+    * *Operand size support*: true
 * **DstUImm**
-    * *Index*: 2
-    * *Description*: Destination, unsigned immediate.
+    * *Description*: Destination (register), source (unsigned immediate)
+    * *Encoding*: B
+    * *Operand size support*: false
 * **DstSrcImm**
-    * *Index*: 3
-    * *Description*: Destination, source, immediate.
+    * *Description*: Destination (register), source (unsigned immediate)
+    * *Encoding*: D
+    * *Operand size support*: true
 * **Label**
-    * *Index*: 4
-    * *Description*: Label.
+    * *Description*: Destination (register), source (unsigned immediate)
+    * *Encoding*: C
+    * *Operand size support*: false
 * **None**
-    * *Index*: 5
-    * *Description*: No operands.
+    * *Description*: Destination (register), source (unsigned immediate)
+    * *Encoding*: A
+    * *Operand size support*: false
 * **Pseudo**
-    * *Index*: 6
-    * *Description*: Pseudo-instruction.
+    * *Description*: Destination (register), source (unsigned immediate)
+    * *Encoding*: A
+    * *Operand size support*: true
