@@ -21,13 +21,13 @@ Used for one-register, one-immediate instructions.
 ### Field Layout
 6 bits | 2 bits | 2 bits | 6 bits | 16 bits
 --- | --- | --- | --- | ---
-`opcode` | `encoding` | `variant` | `register1` | `immediateB`
+`opcode` | `encoding` | `variant` | `register1` | `immediate`
 
 * `opcode` (`ubyte`, 6 bits): The opcode number.
 * `encoding` (`Encoding`, 2 bits): The encoding in use.
-* `variant` (`Variant`, 2 bits): The variant/modifier to apply to immediateB.
+* `variant` (`Variant`, 2 bits): The variant/modifier to apply to the immediate.
 * `register1` (`Register`, 6 bits): The destination/source register.
-* `immediateB` (`ushort`, 16 bits): The encoded unsigned immediate value.
+* `immediate` (`ushort`, 16 bits): The encoded unsigned immediate value.
 
 ## Encoding C
 Used for one-immediate instructions.
@@ -35,12 +35,12 @@ Used for one-immediate instructions.
 ### Field Layout
 6 bits | 2 bits | 2 bits | 20 bits | 2 bits
 --- | --- | --- | --- | ---
-`opcode` | `encoding` | `variant` | `immediateC` | `operandSize`
+`opcode` | `encoding` | `variant` | `immediate` | `operandSize`
 
 * `opcode` (`ubyte`, 6 bits): The opcode number.
 * `encoding` (`Encoding`, 2 bits): The encoding in use.
-* `variant` (`Variant`, 2 bits): The variant/modifier to apply to immediateC.
-* `immediateC` (`int`, 20 bits): The encoded signed immediate value.
+* `variant` (`Variant`, 2 bits): The variant/modifier to apply to the immediate.
+* `immediate` (`int`, 20 bits): The encoded signed immediate value.
 * `operandSize` (`OperandSize`, 2 bits): The sizes of the operands being used.
 
 ## Encoding D
@@ -49,14 +49,14 @@ Used for two-register, one-immediate instructions.
 ### Field Layout
 6 bits | 2 bits | 2 bits | 6 bits | 6 bits | 8 bits | 2 bits
 --- | --- | --- | --- | --- | --- | ---
-`opcode` | `encoding` | `variant` | `register1` | `register2` | `immediateD` | `operandSize`
+`opcode` | `encoding` | `variant` | `register1` | `register2` | `immediate` | `operandSize`
 
 * `opcode` (`ubyte`, 6 bits): The opcode number.
 * `encoding` (`Encoding`, 2 bits): The encoding in use.
-* `variant` (`Variant`, 2 bits): The variant/modifier to apply to register3.
+* `variant` (`Variant`, 2 bits): The variant/modifier to apply to the immediate.
 * `register1` (`Register`, 6 bits): The destination register.
 * `register2` (`Register`, 6 bits): The source register.
-* `immediateD` (`int`, 8 bits): The encoded signed immediate value.
+* `immediate` (`int`, 8 bits): The encoded signed immediate value.
 * `operandSize` (`OperandSize`, 2 bits): The sizes of the operands being used.
 
 ## Variants
