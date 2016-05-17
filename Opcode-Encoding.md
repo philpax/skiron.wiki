@@ -83,23 +83,23 @@ An opcode has an operand format, which specifies which arguments it takes.
     * *Description*: Destination (register), source (register), source (register)
     * *Encoding*: A
     * *Operand size support*: true
-* **DstUImm**
+* **DstUimm**
     * *Description*: Destination (register), source (unsigned immediate)
     * *Encoding*: B
     * *Operand size support*: false
 * **DstSrcImm**
-    * *Description*: Destination (register), source (unsigned immediate)
+    * *Description*: Destination (register), source1 (register), source2 (immediate)
     * *Encoding*: D
     * *Operand size support*: true
 * **Label**
-    * *Description*: Destination (register), source (unsigned immediate)
+    * *Description*: Label (immediate)
     * *Encoding*: C
     * *Operand size support*: false
 * **None**
-    * *Description*: Destination (register), source (unsigned immediate)
+    * *Description*: No operands
     * *Encoding*: A
     * *Operand size support*: false
 * **Pseudo**
-    * *Description*: Destination (register), source (unsigned immediate)
+    * *Description*: Instruction-defined
     * *Encoding*: A
     * *Operand size support*: true
