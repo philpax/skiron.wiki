@@ -138,53 +138,53 @@ Halt operation.
 Store the current instruction pointer in `ra`, and then jump to the given label.
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Label (`Label`)
 
 ## callsv
 Push the current return address, call the given label, and pop the return address.
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Label (`Label`)
 
 ## dw
 Create a word containing `arg2`.
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: None (`None`)
 
 ## jr
 Jump to the given register.
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Label (`Label`)
 
 ## loadi
 Load the given 32-bit immediate, or label, into a register.
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Unsigned immediate (`Uimm`)
 
 ## move
 Copy the value in `src` to `dst`.
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Destination, source (`DstSrc`)
 
 ## pop
 Pop the given register from the stack (i.e. `load register, sp; add sp, 4`).
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Destination (`Dst`)
 
 ## push
 Push the given register onto the stack (i.e. `add sp, -4; store sp, register`).
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Destination (`Dst`)
 
 ## rep
 Repeat the following instruction `arg1` times.
 
 * *Opcode*: Pseudo
-* *Operand Format*: Pseudo (`Pseudo`)
+* *Operand Format*: Unsigned immediate (`Uimm`)
 

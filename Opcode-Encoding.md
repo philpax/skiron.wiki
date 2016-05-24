@@ -75,6 +75,14 @@ The last argument of an instruction can be modified by a Variant before being us
 ## Operand Formats
 An opcode has an operand format, which specifies which arguments it takes.
 
+* **Dst**
+    * *Description*: Destination (register)
+    * *Encoding*: A
+    * *Operand size support*: true
+* **Uimm**
+    * *Description*: Source (unsigned immediate)
+    * *Encoding*: B
+    * *Operand size support*: false
 * **DstSrc**
     * *Description*: Destination (register), source (register)
     * *Encoding*: A
@@ -99,7 +107,3 @@ An opcode has an operand format, which specifies which arguments it takes.
     * *Description*: No operands
     * *Encoding*: A
     * *Operand size support*: false
-* **Pseudo**
-    * *Description*: Instruction-defined
-    * *Encoding*: A
-    * *Operand size support*: true
